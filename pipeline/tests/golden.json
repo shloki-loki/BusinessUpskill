@@ -1,0 +1,569 @@
+{
+ "_about": "The test set. Each case is a listing as the source returns it, and what the pipeline must decide. Add a case for every mistake found, so it can never come back. 'now' is the collection time used for every case.",
+ "now": "2026-12-02T12:00:00.000Z",
+ "cases": [
+  {
+   "name": "IIM case competition is published, business field, strategy role",
+   "source": "unstop",
+   "raw": {
+    "id": 1001,
+    "title": "PROJECT ROZGAR - Public Policy Case Competition",
+    "type": "competitions",
+    "subtype": "case_competition",
+    "region": "online",
+    "isPaid": false,
+    "registerCount": 3,
+    "seo_url": "https://unstop.com/competitions/project-rozgar-1001",
+    "organisation": {
+     "name": "Indian Institute of Management (IIM), Jammu"
+    },
+    "workfunction": [
+     {
+      "name": "Strategy & Planning"
+     }
+    ],
+    "regnRequirements": {
+     "end_regn_dt": "2026-12-05T23:59:00+05:30",
+     "min_team_size": 2,
+     "max_team_size": 4,
+     "eligibility": "{\"sector\":[\"students\"]}"
+    },
+    "prizes": [
+     {
+      "cash": 30000,
+      "currencyCode": "INR"
+     }
+    ]
+   },
+   "expect": {
+    "published": true,
+    "field": "business",
+    "type": "case",
+    "rolesInclude": [
+     "strategy"
+    ]
+   }
+  },
+  {
+   "name": "Company challenge open to working professionals keeps working=true",
+   "source": "unstop",
+   "raw": {
+    "id": 1002,
+    "title": "Mondelez Maestros 2026 - Commercial Track",
+    "type": "competitions",
+    "subtype": "case_competition",
+    "region": "online",
+    "isPaid": false,
+    "registerCount": 938,
+    "seo_url": "https://unstop.com/competitions/maestros-1002",
+    "organisation": {
+     "name": "Mondelēz International"
+    },
+    "workfunction": [
+     {
+      "name": "Brand Marketing"
+     }
+    ],
+    "regnRequirements": {
+     "end_regn_dt": "2026-12-20T23:59:00+05:30",
+     "min_team_size": 1,
+     "max_team_size": 3,
+     "eligibility": "{\"sector\":[\"students\",\"corporates\"]}"
+    },
+    "prizes": [
+     {
+      "cash": 850000,
+      "currencyCode": "INR"
+     }
+    ]
+   },
+   "expect": {
+    "published": true,
+    "field": "business",
+    "working": true
+   }
+  },
+  {
+   "name": "A reel contest hosted by an IIM is not 'business': who hosts it doesn't change what it is",
+   "source": "unstop",
+   "raw": {
+    "id": 1020,
+    "title": "A Reel and Short Film Competition - Green Intelligence for Tomorrow",
+    "type": "competitions",
+    "subtype": "general_competition",
+    "region": "hybrid",
+    "isPaid": false,
+    "registerCount": 8,
+    "seo_url": "https://unstop.com/competitions/reel-1020",
+    "organisation": {
+     "name": "Indian Institute Of Management (IIM) Lucknow - Noida Campus"
+    },
+    "workfunction": [
+     {
+      "name": "Creative Direction"
+     },
+     {
+      "name": "Video Editing"
+     }
+    ],
+    "regnRequirements": {
+     "end_regn_dt": "2026-12-03T23:59:00+05:30",
+     "eligibility": "{\"sector\":[\"students\",\"corporates\"]}"
+    },
+    "prizes": [
+     {
+      "cash": 15000,
+      "currencyCode": "INR"
+     }
+    ]
+   },
+   "expect": {
+    "published": true,
+    "field": "other",
+    "type": "other"
+   }
+  },
+  {
+   "name": "An operations strategy contest at a B-school is a B-school contest in the business field",
+   "source": "unstop",
+   "raw": {
+    "id": 1021,
+    "title": "SCOPE - The Ultimate Operations Strategy Challenge",
+    "type": "competitions",
+    "subtype": "general_competition",
+    "region": "online",
+    "isPaid": false,
+    "registerCount": 22,
+    "seo_url": "https://unstop.com/competitions/scope-1021",
+    "organisation": {
+     "name": "T. A. Pai Management Institute (TAPMI), Manipal"
+    },
+    "workfunction": [
+     {
+      "name": "Strategy & Planning"
+     },
+     {
+      "name": "Supply Chain Operations"
+     }
+    ],
+    "regnRequirements": {
+     "end_regn_dt": "2026-12-13T23:59:00+05:30",
+     "eligibility": "{\"sector\":[\"students\"]}"
+    }
+   },
+   "expect": {
+    "published": true,
+    "field": "business",
+    "type": "bschool"
+   }
+  },
+  {
+   "name": "Registration already closed is left out",
+   "source": "unstop",
+   "raw": {
+    "id": 1003,
+    "title": "Old Case Challenge",
+    "type": "competitions",
+    "subtype": "case_competition",
+    "region": "online",
+    "isPaid": false,
+    "registerCount": 500,
+    "seo_url": "https://unstop.com/competitions/old-1003",
+    "organisation": {
+     "name": "Indian Institute of Management (IIM), Rohtak"
+    },
+    "regnRequirements": {
+     "end_regn_dt": "2026-12-01T23:59:00+05:30"
+    }
+   },
+   "expect": {
+    "published": false,
+    "reason": "deadline_passed"
+   }
+  },
+  {
+   "name": "Closes within 2 hours of collection: too late to be useful, left out",
+   "source": "unstop",
+   "raw": {
+    "id": 1004,
+    "title": "Last Minute Quiz",
+    "type": "quizzes",
+    "region": "online",
+    "isPaid": false,
+    "registerCount": 900,
+    "seo_url": "https://unstop.com/quiz/last-1004",
+    "organisation": {
+     "name": "Shri Ram College of Commerce (SRCC)"
+    },
+    "regnRequirements": {
+     "end_regn_dt": "2026-12-02T13:00:00+00:00"
+    }
+   },
+   "expect": {
+    "published": false,
+    "reason": "deadline_passed"
+   }
+  },
+  {
+   "name": "School-only olympiad is not for our audience",
+   "source": "unstop",
+   "raw": {
+    "id": 1005,
+    "title": "Junior Business Olympiad",
+    "type": "competitions",
+    "subtype": "general_competition",
+    "region": "online",
+    "isPaid": false,
+    "registerCount": 4000,
+    "seo_url": "https://unstop.com/competitions/junior-1005",
+    "organisation": {
+     "name": "Delhi Public School"
+    },
+    "regnRequirements": {
+     "end_regn_dt": "2026-12-20T23:59:00+05:30",
+     "eligibility": "{\"sector\":[\"school\"]}"
+    }
+   },
+   "expect": {
+    "published": false,
+    "reason": "school_only"
+   }
+  },
+  {
+   "name": "Call for articles is not a competition",
+   "source": "unstop",
+   "raw": {
+    "id": 1006,
+    "title": "Call for Articles: Arbitrage December",
+    "type": "competitions",
+    "subtype": "general_competition",
+    "region": "online",
+    "isPaid": false,
+    "registerCount": 4,
+    "seo_url": "https://unstop.com/competitions/arbitrage-1006",
+    "organisation": {
+     "name": "Indian Institute of Management (IIM), Rohtak"
+    },
+    "regnRequirements": {
+     "end_regn_dt": "2026-12-29T23:59:00+05:30"
+    }
+   },
+   "expect": {
+    "published": false,
+    "reason": "not_a_competition"
+   }
+  },
+  {
+   "name": "Campus ambassador programme is not a competition",
+   "source": "unstop",
+   "raw": {
+    "id": 1007,
+    "title": "Campus Ambassador Program",
+    "type": "competitions",
+    "subtype": "general_competition",
+    "region": "online",
+    "isPaid": false,
+    "registerCount": 3000,
+    "seo_url": "https://unstop.com/competitions/ca-1007",
+    "organisation": {
+     "name": "Tata Consultancy Services"
+    },
+    "regnRequirements": {
+     "end_regn_dt": "2026-12-29T23:59:00+05:30"
+    }
+   },
+   "expect": {
+    "published": false,
+    "reason": "not_a_competition"
+   }
+  },
+  {
+   "name": "Unknown organizer with a handful of registrations is left out",
+   "source": "unstop",
+   "raw": {
+    "id": 1008,
+    "title": "Valuation Vanguard 2026 (live Mentorship)",
+    "type": "competitions",
+    "subtype": "general_competition",
+    "region": "online",
+    "isPaid": false,
+    "registerCount": 6,
+    "seo_url": "https://unstop.com/competitions/vv-1008",
+    "organisation": {
+     "name": "InteractUp"
+    },
+    "regnRequirements": {
+     "end_regn_dt": "2027-01-31T06:48:18+05:30"
+    }
+   },
+   "expect": {
+    "published": false,
+    "reason": "low_signal_organizer"
+   }
+  },
+  {
+   "name": "Unknown organizer charging a fee is left out even with many registrations",
+   "source": "unstop",
+   "raw": {
+    "id": 1009,
+    "title": "National Finance Mega Challenge",
+    "type": "competitions",
+    "subtype": "general_competition",
+    "region": "online",
+    "isPaid": true,
+    "registerCount": 5000,
+    "seo_url": "https://unstop.com/competitions/nfmc-1009",
+    "organisation": {
+     "name": "Learn Fast Academy Pvt Ltd"
+    },
+    "regnRequirements": {
+     "end_regn_dt": "2026-12-29T23:59:00+05:30"
+    },
+    "prizes": [
+     {
+      "cash": 100000,
+      "currencyCode": "INR"
+     }
+    ]
+   },
+   "expect": {
+    "published": false,
+    "reason": "low_signal_organizer"
+   }
+  },
+  {
+   "name": "Recognised college charging a fee is published, with the fee labelled",
+   "source": "unstop",
+   "raw": {
+    "id": 1010,
+    "title": "National Finance Olympiad 2027",
+    "type": "competitions",
+    "subtype": "general_competition",
+    "region": "online",
+    "isPaid": true,
+    "registerCount": 300,
+    "seo_url": "https://unstop.com/competitions/nfo-1010",
+    "organisation": {
+     "name": "Shri Ram College of Commerce (SRCC)"
+    },
+    "workfunction": [
+     {
+      "name": "Finance"
+     }
+    ],
+    "regnRequirements": {
+     "end_regn_dt": "2026-12-29T23:59:00+05:30",
+     "eligibility": "{\"sector\":[\"students\"]}"
+    }
+   },
+   "expect": {
+    "published": true,
+    "paid": true,
+    "field": "business"
+   }
+  },
+  {
+   "name": "Unknown organizer with a big crowd and real prize money is published",
+   "source": "unstop",
+   "raw": {
+    "id": 1011,
+    "title": "Building India Case Study Competition 2027",
+    "type": "competitions",
+    "subtype": "case_competition",
+    "region": "online",
+    "isPaid": false,
+    "registerCount": 29369,
+    "seo_url": "https://unstop.com/competitions/bi-1011",
+    "organisation": {
+     "name": "NationBuilding Foundation of India"
+    },
+    "regnRequirements": {
+     "end_regn_dt": "2027-01-10T23:59:00+05:30",
+     "eligibility": "{\"sector\":[\"students\",\"corporates\"]}"
+    },
+    "prizes": [
+     {
+      "cash": 1600000,
+      "currencyCode": "INR"
+     }
+    ]
+   },
+   "expect": {
+    "published": true,
+    "field": "business"
+   }
+  },
+  {
+   "name": "Registration link not on the source's official domain is rejected",
+   "source": "unstop",
+   "raw": {
+    "id": 1012,
+    "title": "Strategy Sprint",
+    "type": "competitions",
+    "subtype": "case_competition",
+    "region": "online",
+    "isPaid": false,
+    "registerCount": 900,
+    "seo_url": "http://bit.ly/strategy-sprint",
+    "organisation": {
+     "name": "Indian Institute of Management (IIM), Udaipur"
+    },
+    "regnRequirements": {
+     "end_regn_dt": "2026-12-29T23:59:00+05:30"
+    }
+   },
+   "expect": {
+    "published": false,
+    "reason": "url_not_official"
+   }
+  },
+  {
+   "name": "Devfolio-verified hackathon in India is published",
+   "source": "devfolio",
+   "raw": {
+    "uuid": "abc",
+    "name": "Innerve 11.0",
+    "slug": "innerve-11",
+    "verified": true,
+    "private": false,
+    "is_online": false,
+    "country": "India",
+    "city": "Pune",
+    "team_min": 2,
+    "team_size": 4,
+    "participants_count": 900,
+    "location": "Army Institute of Technology, Pune",
+    "hackathon_setting": {
+     "reg_ends_at": "2026-12-30T18:29:00+00:00"
+    },
+    "themes": [
+     {
+      "name": "Fintech"
+     }
+    ],
+    "prizes": [
+     {},
+     {}
+    ]
+   },
+   "expect": {
+    "published": true,
+    "type": "hackathon"
+   }
+  },
+  {
+   "name": "In-person hackathon abroad is left out",
+   "source": "devfolio",
+   "raw": {
+    "uuid": "def",
+    "name": "ETHChiangmai & Longevity Hackathon 2026",
+    "slug": "chiangmai",
+    "verified": true,
+    "private": false,
+    "is_online": false,
+    "country": "Thailand",
+    "city": "Chiang Mai",
+    "participants_count": 100,
+    "hackathon_setting": {
+     "reg_ends_at": "2026-12-09T17:00:00+00:00"
+    }
+   },
+   "expect": {
+    "published": false,
+    "reason": "outside_india_in_person"
+   }
+  },
+  {
+   "name": "Private Devfolio event is left out",
+   "source": "devfolio",
+   "raw": {
+    "uuid": "ghi",
+    "name": "Closed Hack",
+    "slug": "closed",
+    "verified": true,
+    "private": true,
+    "is_online": true,
+    "participants_count": 100,
+    "hackathon_setting": {
+     "reg_ends_at": "2026-12-09T17:00:00+00:00"
+    }
+   },
+   "expect": {
+    "published": false,
+    "reason": "invite_only"
+   }
+  },
+  {
+   "name": "Devpost hackathon with same-month date range parses and is published",
+   "source": "devpost",
+   "raw": {
+    "id": 5001,
+    "title": "Codegeist 2026",
+    "organization_name": "Atlassian",
+    "url": "https://codegeist2026.devpost.com/",
+    "displayed_location": {
+     "icon": "globe",
+     "location": "Online"
+    },
+    "submission_period_dates": "Dec 01 - 22, 2026",
+    "registrations_count": 6902,
+    "managed_by_devpost_badge": true,
+    "invite_only": false,
+    "prize_amount": "$<span data-currency-value>120,000</span>",
+    "themes": [
+     {
+      "name": "Enterprise"
+     }
+    ]
+   },
+   "expect": {
+    "published": true,
+    "deadline": "2026-12-22T00:00:00.000Z"
+   }
+  },
+  {
+   "name": "Small unmanaged Devpost hackathon is left out",
+   "source": "devpost",
+   "raw": {
+    "id": 5002,
+    "title": "hacks test",
+    "organization_name": "someone",
+    "url": "https://hackstest.devpost.com/",
+    "displayed_location": {
+     "icon": "globe",
+     "location": "Online"
+    },
+    "submission_period_dates": "Nov 01 - Dec 30, 2026",
+    "registrations_count": 12,
+    "managed_by_devpost_badge": false,
+    "invite_only": false
+   },
+   "expect": {
+    "published": false,
+    "reason": "low_signal_organizer"
+   }
+  },
+  {
+   "name": "Invite-only Devpost hackathon is left out",
+   "source": "devpost",
+   "raw": {
+    "id": 5003,
+    "title": "Partner Hack",
+    "organization_name": "Google",
+    "url": "https://partner.devpost.com/",
+    "displayed_location": {
+     "icon": "globe",
+     "location": "Online"
+    },
+    "submission_period_dates": "Nov 01 - Dec 30, 2026",
+    "registrations_count": 900,
+    "managed_by_devpost_badge": true,
+    "invite_only": true
+   },
+   "expect": {
+    "published": false,
+    "reason": "invite_only"
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+name: Collect competitions
+
+# Every 6 hours: fetch listings, run every check, and commit the result if the test set passes.
+# Vercel redeploys the site automatically when data/competitions.json changes.
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Test set must pass before anything is published
+        run: npm test
+      - name: Collect and check listings
+        run: npm run collect
+      - name: Commit if listings changed
+        run: |
+          git config user.name "competitions-bot"
+          git config user.email "competitions-bot@users.noreply.github.com"
+          git add data/competitions.json data/pipeline-report.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "data: refresh competitions"
+            git push
+          fi
