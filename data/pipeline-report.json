@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T16:18:59.093Z",
+ "generatedAt": "2026-12-02T16:20:17.114Z",
  "fetched": 851,
  "published": 567,
  "rejected": [
@@ -899,14 +899,14 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:28603",
-   "title": "MCA 2026 projects",
-   "reason": "invite_only"
-  },
-  {
    "id": "devpost:31924",
    "title": "HACKRISE'26",
    "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:28603",
+   "title": "MCA 2026 projects",
+   "reason": "invite_only"
   },
   {
    "id": "devpost:31974",
@@ -939,6 +939,11 @@
    "reason": "invite_only"
   },
   {
+   "id": "devpost:32134",
+   "title": "Dev Winter of Creativity",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "devpost:32282",
    "title": "UrbanForge: Engineering Tomorrow's Cities",
    "reason": "low_signal_organizer"
@@ -947,11 +952,6 @@
    "id": "devpost:32299",
    "title": "TestSubmissionHackathon",
    "reason": "deadline_passed"
-  },
-  {
-   "id": "devpost:32134",
-   "title": "Dev Winter of Creativity",
-   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:31222",

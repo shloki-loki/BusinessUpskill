@@ -22,6 +22,7 @@ interface Case {
     working?: boolean;
     paid?: boolean;
     deadline?: string;
+    organizerKind?: string;
   };
 }
 
@@ -56,6 +57,7 @@ for (const c of golden.cases) {
     if (c.expect.working !== undefined) assert.equal(p.eligibility.working, c.expect.working);
     if (c.expect.paid !== undefined) assert.equal(p.fee.paid, c.expect.paid);
     if (c.expect.deadline) assert.equal(p.deadline, c.expect.deadline);
+    if (c.expect.organizerKind) assert.equal(p.organizerKind, c.expect.organizerKind);
     for (const r of c.expect.rolesInclude ?? []) assert.ok(p.roles.includes(r as never), `missing role ${r}`);
     assert.ok(p.trust.length > 0, "published listings must say why they are trusted");
     assert.ok(p.summary.length > 20, "published listings need a summary");

@@ -158,6 +158,37 @@
    }
   },
   {
+   "name": "A 'Government College' is a college, not a public body (keeps it out of Company briefs)",
+   "source": "unstop",
+   "raw": {
+    "id": 1022,
+    "title": "IgniteCase - 2026",
+    "type": "competitions",
+    "subtype": "case_competition",
+    "region": "hybrid",
+    "isPaid": false,
+    "registerCount": 38,
+    "seo_url": "https://unstop.com/competitions/ignitecase-1022",
+    "organisation": {
+     "name": "Government College Of Engineering, Amravati, Maharashtra"
+    },
+    "workfunction": [
+     {
+      "name": "Strategy & Planning"
+     }
+    ],
+    "regnRequirements": {
+     "end_regn_dt": "2026-12-06T23:59:00+05:30",
+     "eligibility": "{\"sector\":[\"students\"]}"
+    }
+   },
+   "expect": {
+    "published": true,
+    "organizerKind": "college",
+    "field": "business"
+   }
+  },
+  {
    "name": "Registration already closed is left out",
    "source": "unstop",
    "raw": {

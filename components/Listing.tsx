@@ -57,7 +57,7 @@ export default function Listing({
 
       <div className="listing__right">
         <div className="listing__prize">
-          {prize ?? <span className="muted">·</span>}
+          {prize}
           <small>{prize ? "Prize pool" : c.prize.text ? c.prize.text.split(" · ")[0] : "Prizes on site"}</small>
         </div>
         <a

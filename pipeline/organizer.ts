@@ -17,8 +17,10 @@ const COMPANY =
 
 export function classifyOrganizer(name: string): { kind: OrganizerKind; recognised: boolean } {
   const n = name.trim();
-  if (GOVERNMENT.test(n)) return { kind: "government", recognised: true };
+  // "Government College of Engineering" is a college, not a public body: check education first.
   if (INSTITUTION.test(n)) return { kind: "college", recognised: true };
+  if (GENERIC_EDU.test(n) && /\b(college|universit|institut|polytechnic|school)/i.test(n)) return { kind: "college", recognised: true };
+  if (GOVERNMENT.test(n)) return { kind: "government", recognised: true };
   if (COMPANY.test(n)) return { kind: "company", recognised: true };
   if (GENERIC_EDU.test(n)) return { kind: "college", recognised: true };
   return { kind: "community", recognised: false };
