@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-02T16:20:17.114Z",
- "fetched": 851,
- "published": 567,
+ "generatedAt": "2026-12-03T02:15:39.924Z",
+ "fetched": 815,
+ "published": 539,
  "rejected": [
   {
-   "id": "unstop:1840321",
-   "title": "Winter of Code",
+   "id": "unstop:1840617",
+   "title": "AI-Powered Digital Marketing Challenge 2026",
    "reason": "low_signal_organizer"
   },
   {
-   "id": "unstop:1836910",
-   "title": "Protocol-03",
+   "id": "unstop:1840321",
+   "title": "Winter of Code",
    "reason": "low_signal_organizer"
   },
   {
@@ -49,13 +49,13 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "unstop:1836876",
-   "title": "Odisha Energy Innovation Challenge & Hackathon 2027",
+   "id": "unstop:1839170",
+   "title": "AITD Events Platform Launch 2027",
    "reason": "low_signal_organizer"
   },
   {
-   "id": "unstop:1839170",
-   "title": "AITD Events Platform Launch 2027",
+   "id": "unstop:1836910",
+   "title": "Protocol-03",
    "reason": "low_signal_organizer"
   },
   {
@@ -79,6 +79,11 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "unstop:1836876",
+   "title": "Odisha Energy Innovation Challenge & Hackathon 2027",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "unstop:1839499",
    "title": "Winter Data Science Hackathon",
    "reason": "low_signal_organizer"
@@ -89,18 +94,8 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "unstop:1838869",
-   "title": "Clone Hackathon",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "unstop:1837926",
    "title": "Perihelion - Winter Projects on Astronomy",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1837232",
-   "title": "GTM Challenge: Build & Execute the Go-To-Market Strategy for mVuew",
    "reason": "low_signal_organizer"
   },
   {
@@ -131,6 +126,11 @@
   {
    "id": "unstop:1828018",
    "title": "Global Equity Investing Competition Season 5",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1837232",
+   "title": "GTM Challenge: Build & Execute the Go-To-Market Strategy for mVuew",
    "reason": "low_signal_organizer"
   },
   {
@@ -184,11 +184,6 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "unstop:1834166",
-   "title": "Vishleshan: Call for Articles",
-   "reason": "not_a_competition"
-  },
-  {
    "id": "unstop:1833888",
    "title": "Free Campus Placement Aptitude Mock 2026 – TCS, Infosys, Wipro, Accenture Pattern | OfEd",
    "reason": "low_signal_organizer"
@@ -209,34 +204,9 @@
    "reason": "school_only"
   },
   {
-   "id": "unstop:1806741",
-   "title": "\"partha Sarathi \": The B-Plan Competition",
-   "reason": "deadline_passed"
-  },
-  {
-   "id": "unstop:1806734",
-   "title": "Vidhura: A Finance Model",
-   "reason": "deadline_passed"
-  },
-  {
-   "id": "unstop:1806738",
-   "title": "\"Drona\" -The Data Analytics Event",
-   "reason": "deadline_passed"
-  },
-  {
-   "id": "unstop:1806709",
-   "title": "\"yudhishthira \"- the Best Manager",
-   "reason": "deadline_passed"
-  },
-  {
-   "id": "unstop:1806739",
-   "title": "\"Savyasachi\" :The Marketing and Sales Event",
-   "reason": "deadline_passed"
-  },
-  {
-   "id": "unstop:1827890",
-   "title": "NextGen Tech Quiz 2026",
-   "reason": "low_signal_organizer"
+   "id": "unstop:1834166",
+   "title": "Vishleshan: Call for Articles",
+   "reason": "not_a_competition"
   },
   {
    "id": "unstop:1834396",
@@ -329,6 +299,41 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "unstop:1827890",
+   "title": "NextGen Tech Quiz 2026",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1827874",
+   "title": "Treasure Hunt",
+   "reason": "not_a_competition"
+  },
+  {
+   "id": "unstop:1824861",
+   "title": "Find Your North 2026: The Career Compass Challenge",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1813102",
+   "title": "Dental Hackers 2026",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1803073",
+   "title": "CyberHX Global Campus Ambassador Challenge 2026",
+   "reason": "not_a_competition"
+  },
+  {
+   "id": "unstop:1763841",
+   "title": "Nexus Quest - Class VI",
+   "reason": "school_only"
+  },
+  {
+   "id": "unstop:1763837",
+   "title": "Nexus Quest - Class VIII",
+   "reason": "school_only"
+  },
+  {
    "id": "unstop:1826867",
    "title": "UNIVION: CHRONOS DE NOVO",
    "reason": "low_signal_organizer"
@@ -346,56 +351,6 @@
   {
    "id": "unstop:1772202",
    "title": "National Finance Olympiad 2027",
-   "reason": "school_only"
-  },
-  {
-   "id": "unstop:1827874",
-   "title": "Treasure Hunt",
-   "reason": "not_a_competition"
-  },
-  {
-   "id": "unstop:1824861",
-   "title": "Find Your North 2026: The Career Compass Challenge",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1818973",
-   "title": "Mesa' Future Founders Challenge",
-   "reason": "school_only"
-  },
-  {
-   "id": "unstop:1813102",
-   "title": "Dental Hackers 2026",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1806794",
-   "title": "Vaak Chaturya: The Debate Competition",
-   "reason": "deadline_passed"
-  },
-  {
-   "id": "unstop:1806748",
-   "title": "Akarshana: The HR Challenge",
-   "reason": "deadline_passed"
-  },
-  {
-   "id": "unstop:1806807",
-   "title": "Nava Pravartana : Business Plan",
-   "reason": "deadline_passed"
-  },
-  {
-   "id": "unstop:1803073",
-   "title": "CyberHX Global Campus Ambassador Challenge 2026",
-   "reason": "not_a_competition"
-  },
-  {
-   "id": "unstop:1763841",
-   "title": "Nexus Quest - Class VI",
-   "reason": "school_only"
-  },
-  {
-   "id": "unstop:1763837",
-   "title": "Nexus Quest - Class VIII",
    "reason": "school_only"
   },
   {
@@ -457,6 +412,11 @@
    "id": "unstop:1823604",
    "title": "Adaptics - Open Innovation Hackathon",
    "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1818973",
+   "title": "Mesa' Future Founders Challenge",
+   "reason": "school_only"
   },
   {
    "id": "unstop:1820748",
@@ -574,6 +534,11 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "unstop:1795503",
+   "title": "Line Follower",
+   "reason": "deadline_passed"
+  },
+  {
    "id": "unstop:1809171",
    "title": "Game On Night: The Prompt Challenge",
    "reason": "not_a_competition"
@@ -582,11 +547,6 @@
    "id": "unstop:1805107",
    "title": "Bad Ideas Only",
    "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1806797",
-   "title": "Jnaanalaya: The Quiz Competition",
-   "reason": "deadline_passed"
   },
   {
    "id": "unstop:1806159",
@@ -864,14 +824,14 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32261",
-   "title": "STEM For Tomorrow",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "devpost:32091",
    "title": "Econet E-Novate Hackathon 2026",
    "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:32261",
+   "title": "STEM For Tomorrow",
+   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:32193",
@@ -894,13 +854,13 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32141",
-   "title": "unihacks",
+   "id": "devpost:31924",
+   "title": "HACKRISE'26",
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:31924",
-   "title": "HACKRISE'26",
+   "id": "devpost:32141",
+   "title": "unihacks",
    "reason": "low_signal_organizer"
   },
   {
@@ -926,7 +886,7 @@
   {
    "id": "devpost:32246",
    "title": "Fanshawe Hacks",
-   "reason": "low_signal_organizer"
+   "reason": "deadline_passed"
   },
   {
    "id": "devpost:32248",
@@ -947,11 +907,6 @@
    "id": "devpost:32282",
    "title": "UrbanForge: Engineering Tomorrow's Cities",
    "reason": "low_signal_organizer"
-  },
-  {
-   "id": "devpost:32299",
-   "title": "TestSubmissionHackathon",
-   "reason": "deadline_passed"
   },
   {
    "id": "devpost:31222",
@@ -1004,14 +959,14 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:28629",
-   "title": "Tech to Treasure Hackathon",
-   "reason": "outside_india_in_person"
-  },
-  {
    "id": "devpost:31827",
    "title": "AI for Human Impact: A Global BASIS Hackathon",
    "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:28629",
+   "title": "Tech to Treasure Hackathon",
+   "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:31800",
@@ -1049,14 +1004,14 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:28304",
-   "title": "Hoya Hacks 2027",
-   "reason": "outside_india_in_person"
-  },
-  {
    "id": "devpost:31722",
    "title": "DeveloperWeek New York 2027 Hackathon",
    "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:28304",
+   "title": "Hoya Hacks 2027",
+   "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:32220",
@@ -1164,11 +1119,6 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:31162",
-   "title": "Desert Dev Lab 2027",
-   "reason": "outside_india_in_person"
-  },
-  {
    "id": "devpost:32255",
    "title": "BurHacks - AI For The Little Things",
    "reason": "low_signal_organizer"
@@ -1176,11 +1126,6 @@
   {
    "id": "devpost:32027",
    "title": "Civic Hacks 2027",
-   "reason": "outside_india_in_person"
-  },
-  {
-   "id": "devpost:31674",
-   "title": "Ticket to Hack 2027 @ UVA",
    "reason": "outside_india_in_person"
   },
   {
@@ -1192,6 +1137,11 @@
    "id": "devpost:32251",
    "title": "TechArenaX Vibe Coding Challenge — Season 01",
    "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:31674",
+   "title": "Ticket to Hack 2027 @ UVA",
+   "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:30608",
@@ -1221,6 +1171,11 @@
   {
    "id": "devpost:30988",
    "title": "Revolution",
+   "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:32081",
+   "title": "DragonHacks 2027: Fire and Ice",
    "reason": "outside_india_in_person"
   },
   {
@@ -1384,8 +1339,13 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32081",
-   "title": "DragonHacks 2027: Fire and Ice",
+   "id": "devpost:32305",
+   "title": "Algosoup FDE Hackathon",
+   "reason": "invite_only"
+  },
+  {
+   "id": "devpost:32304",
+   "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
    "reason": "outside_india_in_person"
   },
   {
@@ -1425,12 +1385,12 @@
   }
  ],
  "rejectedByReason": {
-  "low_signal_organizer": 183,
+  "low_signal_organizer": 182,
   "school_only": 15,
   "not_a_competition": 12,
-  "deadline_passed": 10,
+  "deadline_passed": 2,
   "outside_india_in_person": 49,
-  "invite_only": 12,
+  "invite_only": 13,
   "duplicate": 3
  },
  "sourceErrors": []
