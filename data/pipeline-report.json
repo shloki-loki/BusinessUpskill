@@ -1,8 +1,13 @@
 {
- "generatedAt": "2026-12-20T21:38:24.995Z",
- "fetched": 942,
- "published": 664,
+ "generatedAt": "2026-12-21T05:42:44.896Z",
+ "fetched": 944,
+ "published": 660,
  "rejected": [
+  {
+   "id": "unstop:1858148",
+   "title": "Evolvers Hyderabad Season 2",
+   "reason": "low_signal_organizer"
+  },
   {
    "id": "unstop:1876112",
    "title": "Skillumni Medical Coding Assesment",
@@ -257,6 +262,11 @@
    "id": "unstop:1862790",
    "title": "DragonX Global Silicon Challenge 2027 – International Chip Design Hackathon",
    "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1861418",
+   "title": "SIDE QUEST IRL – Google Gemini AI Challenge",
+   "reason": "deadline_passed"
   },
   {
    "id": "unstop:1856255",
@@ -604,6 +614,11 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "unstop:1813372",
+   "title": "Mondelēz Maestros 2026 - Commercial Track",
+   "reason": "deadline_passed"
+  },
+  {
    "id": "unstop:1761846",
    "title": "Rabinjathon: Prime 1",
    "reason": "low_signal_organizer"
@@ -789,18 +804,18 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:31795",
-   "title": "AccessED Hacks",
-   "reason": "deadline_passed"
-  },
-  {
    "id": "devpost:32071",
    "title": "AWS Partnerships re:Imagined - Agents and Automations Hackathon",
    "reason": "invite_only"
   },
   {
-   "id": "devpost:32161",
-   "title": "Hackstead: Winterfest",
+   "id": "devpost:32133",
+   "title": "Creators AI Winter Challenge",
+   "reason": "deadline_passed"
+  },
+  {
+   "id": "devpost:32134",
+   "title": "Dev Winter of Creativity",
    "reason": "deadline_passed"
   },
   {
@@ -859,13 +874,13 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32141",
-   "title": "unihacks",
+   "id": "devpost:32343",
+   "title": "AI in Finance: Investing & Financial Decisions",
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32343",
-   "title": "AI in Finance: Investing & Financial Decisions",
+   "id": "devpost:32141",
+   "title": "unihacks",
    "reason": "low_signal_organizer"
   },
   {
@@ -911,7 +926,7 @@
   {
    "id": "devpost:32417",
    "title": "UF in Brazil AI Hackathon",
-   "reason": "invite_only"
+   "reason": "deadline_passed"
   },
   {
    "id": "devpost:32421",
@@ -926,6 +941,11 @@
   {
    "id": "devpost:32355",
    "title": "Global Mathematical Modeling & Innovation Challenge",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:32435",
+   "title": "CiV Advent Mini-CTF Week",
    "reason": "low_signal_organizer"
   },
   {
@@ -969,14 +989,14 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:28629",
-   "title": "Tech to Treasure Hackathon",
-   "reason": "outside_india_in_person"
-  },
-  {
    "id": "devpost:32255",
    "title": "BurHacks - AI For The Little Things",
    "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:28629",
+   "title": "Tech to Treasure Hackathon",
+   "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:31141",
@@ -1039,14 +1059,14 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32082",
-   "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
+   "id": "devpost:32296",
+   "title": "12 days of AI",
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:29980",
-   "title": "Vibe Code Animated Maps",
-   "reason": "invite_only"
+   "id": "devpost:32082",
+   "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
+   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:30110",
@@ -1054,9 +1074,9 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32296",
-   "title": "12 days of AI",
-   "reason": "low_signal_organizer"
+   "id": "devpost:29980",
+   "title": "Vibe Code Animated Maps",
+   "reason": "invite_only"
   },
   {
    "id": "devpost:32081",
@@ -1079,13 +1099,13 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32149",
-   "title": "Knightlytics",
+   "id": "devpost:32357",
+   "title": "Innovation AI",
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32357",
-   "title": "Innovation AI",
+   "id": "devpost:32149",
+   "title": "Knightlytics",
    "reason": "low_signal_organizer"
   },
   {
@@ -1124,6 +1144,11 @@
    "reason": "invite_only"
   },
   {
+   "id": "devpost:32027",
+   "title": "Civic Hacks 2027",
+   "reason": "outside_india_in_person"
+  },
+  {
    "id": "devpost:30418",
    "title": "RebelHacks 2027",
    "reason": "outside_india_in_person"
@@ -1131,11 +1156,6 @@
   {
    "id": "devpost:32304",
    "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
-   "reason": "outside_india_in_person"
-  },
-  {
-   "id": "devpost:32027",
-   "title": "Civic Hacks 2027",
    "reason": "outside_india_in_person"
   },
   {
@@ -1199,6 +1219,11 @@
    "reason": "outside_india_in_person"
   },
   {
+   "id": "devpost:32347",
+   "title": "LyfeHacks 2027",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "devpost:30402",
    "title": "nwHacks 2027",
    "reason": "outside_india_in_person"
@@ -1207,11 +1232,6 @@
    "id": "devpost:31978",
    "title": "checkpoint journeys — hanoi",
    "reason": "outside_india_in_person"
-  },
-  {
-   "id": "devpost:32347",
-   "title": "LyfeHacks 2027",
-   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:30119",
@@ -1304,6 +1324,11 @@
    "reason": "outside_india_in_person"
   },
   {
+   "id": "devpost:32340",
+   "title": "NUS FinTech Summit 2027",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "devpost:32368",
    "title": "Haxiom Winter Hackathon",
    "reason": "low_signal_organizer"
@@ -1311,6 +1336,11 @@
   {
    "id": "devpost:32290",
    "title": "LancerHacks X",
+   "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:32436",
+   "title": "Against the Clock",
    "reason": "outside_india_in_person"
   },
   {
@@ -1354,14 +1384,14 @@
    "reason": "invite_only"
   },
   {
-   "id": "devpost:32340",
-   "title": "NUS FinTech Summit 2027",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "devpost:32386",
    "title": "Daniel H. Plotnick Memorial Computing Competition",
    "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:32425",
+   "title": "Health Hacks",
+   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:32175",
@@ -1395,12 +1425,12 @@
   }
  ],
  "rejectedByReason": {
-  "low_signal_organizer": 185,
+  "low_signal_organizer": 188,
   "not_a_competition": 11,
+  "deadline_passed": 5,
   "school_only": 10,
-  "outside_india_in_person": 52,
-  "deadline_passed": 2,
-  "invite_only": 13,
+  "outside_india_in_person": 53,
+  "invite_only": 12,
   "duplicate": 5
  },
  "sourceErrors": []
