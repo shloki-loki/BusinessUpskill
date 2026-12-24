@@ -1,8 +1,18 @@
 {
- "generatedAt": "2026-12-23T22:58:16.641Z",
- "fetched": 1047,
- "published": 736,
+ "generatedAt": "2026-12-24T06:08:03.180Z",
+ "fetched": 1054,
+ "published": 737,
  "rejected": [
+  {
+   "id": "unstop:1886480",
+   "title": "Frontend Debugging Quiz: Find the Cause of 3 UI Bugs",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1885921",
+   "title": "ENTROX 1.0",
+   "reason": "low_signal_organizer"
+  },
   {
    "id": "unstop:1877958",
    "title": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
@@ -32,6 +42,26 @@
    "id": "unstop:1883341",
    "title": "The Big Student Challenge 2027",
    "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1885257",
+   "title": "Create Your Way In: 48-Hour Creative Challenge",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1843845",
+   "title": "Battle of Brains",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1885223",
+   "title": "Braille code-Techsrijan'27",
+   "reason": "deadline_passed"
+  },
+  {
+   "id": "unstop:1885260",
+   "title": "Brain & Brawn -TechSrijan'27",
+   "reason": "deadline_passed"
   },
   {
    "id": "unstop:1814354",
@@ -81,11 +111,6 @@
   {
    "id": "unstop:1881159",
    "title": "Escape the Office at 2 AM: Free Online Game, Win Rs 1,100",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1875005",
-   "title": "Data-Tales",
    "reason": "low_signal_organizer"
   },
   {
@@ -159,6 +184,11 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "unstop:1875005",
+   "title": "Data-Tales",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "unstop:1880744",
    "title": "GramBasket Startup Growth & Sustainability Challenge",
    "reason": "low_signal_organizer"
@@ -194,16 +224,6 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "unstop:1858148",
-   "title": "Evolvers Hyderabad Season 2",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1877113",
-   "title": "आRAMBH",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "unstop:1873792",
    "title": "National Elocution Competition",
    "reason": "low_signal_organizer"
@@ -234,8 +254,13 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "unstop:1869464",
-   "title": "QES Grand Prix - Arena - A Sports Themed Quiz",
+   "id": "unstop:1858148",
+   "title": "Evolvers Hyderabad Season 2",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1877113",
+   "title": "आRAMBH",
    "reason": "low_signal_organizer"
   },
   {
@@ -354,13 +379,8 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "unstop:1869568",
-   "title": "QES Grand Prix - Literati - A Language & Literature Themed Quiz",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1868991",
-   "title": "Innovators Hub Hackathon 2K27",
+   "id": "unstop:1869464",
+   "title": "QES Grand Prix - Arena - A Sports Themed Quiz",
    "reason": "low_signal_organizer"
   },
   {
@@ -412,6 +432,16 @@
    "id": "unstop:1827874",
    "title": "Treasure Hunt",
    "reason": "not_a_competition"
+  },
+  {
+   "id": "unstop:1869568",
+   "title": "QES Grand Prix - Literati - A Language & Literature Themed Quiz",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1868991",
+   "title": "Innovators Hub Hackathon 2K27",
+   "reason": "low_signal_organizer"
   },
   {
    "id": "unstop:1867476",
@@ -974,8 +1004,8 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:31734",
-   "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
+   "id": "devpost:32395",
+   "title": "checkpoint x lineage — unfinished business",
    "reason": "low_signal_organizer"
   },
   {
@@ -984,8 +1014,8 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32395",
-   "title": "checkpoint x lineage — unfinished business",
+   "id": "devpost:31734",
+   "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
    "reason": "low_signal_organizer"
   },
   {
@@ -1034,13 +1064,13 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:31974",
-   "title": "PhysTech 2027: Physical Activity and Technology Hack Day",
+   "id": "devpost:32340",
+   "title": "NUS FinTech Summit 2027",
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32340",
-   "title": "NUS FinTech Summit 2027",
+   "id": "devpost:31974",
+   "title": "PhysTech 2027: Physical Activity and Technology Hack Day",
    "reason": "low_signal_organizer"
   },
   {
@@ -1119,9 +1149,9 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:28629",
-   "title": "Tech to Treasure Hackathon",
-   "reason": "outside_india_in_person"
+   "id": "devpost:32296",
+   "title": "12 days of AI",
+   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:32067",
@@ -1129,14 +1159,14 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32377",
-   "title": "Moss Inference Hackathon (Bengaluru Edition)",
+   "id": "devpost:28629",
+   "title": "Tech to Treasure Hackathon",
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32296",
-   "title": "12 days of AI",
-   "reason": "low_signal_organizer"
+   "id": "devpost:32377",
+   "title": "Moss Inference Hackathon (Bengaluru Edition)",
+   "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:31722",
@@ -1169,6 +1199,11 @@
    "reason": "outside_india_in_person"
   },
   {
+   "id": "devpost:32360",
+   "title": "Students in AI Build Challenge",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "devpost:32346",
    "title": "DeFy'27",
    "reason": "outside_india_in_person"
@@ -1177,11 +1212,6 @@
    "id": "devpost:30163",
    "title": "H.A.R.D. Hack 2027",
    "reason": "outside_india_in_person"
-  },
-  {
-   "id": "devpost:32360",
-   "title": "Students in AI Build Challenge",
-   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:32082",
@@ -1199,6 +1229,11 @@
    "reason": "outside_india_in_person"
   },
   {
+   "id": "devpost:32081",
+   "title": "DragonHacks 2027: Fire and Ice",
+   "reason": "outside_india_in_person"
+  },
+  {
    "id": "devpost:30110",
    "title": "MEGA Hackathon 2027",
    "reason": "low_signal_organizer"
@@ -1207,11 +1242,6 @@
    "id": "devpost:29980",
    "title": "Vibe Code Animated Maps",
    "reason": "invite_only"
-  },
-  {
-   "id": "devpost:32081",
-   "title": "DragonHacks 2027: Fire and Ice",
-   "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:32209",
@@ -1259,13 +1289,13 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32304",
-   "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
+   "id": "devpost:32293",
+   "title": "Columbia DevFest 2027",
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32293",
-   "title": "Columbia DevFest 2027",
+   "id": "devpost:32304",
+   "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
    "reason": "outside_india_in_person"
   },
   {
@@ -1329,6 +1359,11 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "devpost:30119",
+   "title": "CruzHacks 2027",
+   "reason": "outside_india_in_person"
+  },
+  {
    "id": "devpost:32431",
    "title": "JerseyJam",
    "reason": "low_signal_organizer"
@@ -1346,11 +1381,6 @@
   {
    "id": "devpost:32418",
    "title": "Interlake Programming Club 2026 Winter Hackathon",
-   "reason": "outside_india_in_person"
-  },
-  {
-   "id": "devpost:30119",
-   "title": "CruzHacks 2027",
    "reason": "outside_india_in_person"
   },
   {
@@ -1389,9 +1419,19 @@
    "reason": "outside_india_in_person"
   },
   {
+   "id": "devpost:32447",
+   "title": "SourceHacks V2",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "devpost:31280",
    "title": "SVC Hackathon 2027",
    "reason": "invite_only"
+  },
+  {
+   "id": "devpost:32455",
+   "title": "Neighborhood Hacks: Accessibility Challenge 2027",
+   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:32403",
@@ -1407,11 +1447,6 @@
    "id": "devpost:31181",
    "title": "Business Battlefield 2027",
    "reason": "outside_india_in_person"
-  },
-  {
-   "id": "devpost:32447",
-   "title": "SourceHacks V2",
-   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:32411",
@@ -1476,11 +1511,6 @@
   {
    "id": "devpost:32425",
    "title": "Health Hacks",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "devpost:32455",
-   "title": "Neighborhood Hacks: Accessibility Challenge 2027",
    "reason": "low_signal_organizer"
   },
   {
@@ -1560,11 +1590,11 @@
   }
  ],
  "rejectedByReason": {
-  "low_signal_organizer": 210,
+  "low_signal_organizer": 214,
+  "deadline_passed": 8,
   "not_a_competition": 14,
   "school_only": 12,
   "invite_only": 11,
-  "deadline_passed": 6,
   "outside_india_in_person": 53,
   "duplicate": 5
  },
