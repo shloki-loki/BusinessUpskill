@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-27T22:18:13.942Z",
- "fetched": 1111,
- "published": 811,
+ "generatedAt": "2026-12-28T06:38:35.620Z",
+ "fetched": 1128,
+ "published": 825,
  "rejected": [
   {
-   "id": "unstop:1894381",
-   "title": "CloudQuest",
-   "reason": "low_signal_organizer"
+   "id": "unstop:1896967",
+   "title": "Invest-Thon 2027 | Hackathon by Zetheta | ₹5,00,000 Worth of Internship Stipends",
+   "reason": "not_a_competition"
   },
   {
    "id": "unstop:1895289",
@@ -19,23 +19,13 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "unstop:1894381",
+   "title": "CloudQuest",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "unstop:1889301",
    "title": "AI Quest 2026 | National-Level Artificial Intelligence Quiz Competition",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1893905",
-   "title": "DevSprint India Hackathon",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1893951",
-   "title": "Cyber Threat Intelligence Challenge 2027 – Doomsday Edition",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1893952",
-   "title": "Campus Placement Aptitude Challenge 1 - 2027",
    "reason": "low_signal_organizer"
   },
   {
@@ -101,6 +91,21 @@
   {
    "id": "unstop:1889725",
    "title": "Prompt Quest",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1893905",
+   "title": "DevSprint India Hackathon",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1893951",
+   "title": "Cyber Threat Intelligence Challenge 2027 – Doomsday Edition",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1893952",
+   "title": "Campus Placement Aptitude Challenge 1 - 2027",
    "reason": "low_signal_organizer"
   },
   {
@@ -294,6 +299,11 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "unstop:1882101",
+   "title": "AIML QUIZ COMPETITION",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "unstop:1881830",
    "title": "Global Equity Valuation Competition (Season 4)",
    "reason": "low_signal_organizer"
@@ -349,16 +359,6 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "unstop:1858148",
-   "title": "Evolvers Hyderabad Season 2",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1877113",
-   "title": "आRAMBH",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "unstop:1873792",
    "title": "National Elocution Competition",
    "reason": "low_signal_organizer"
@@ -381,6 +381,11 @@
   {
    "id": "unstop:1869464",
    "title": "QES Grand Prix - Arena - A Sports Themed Quiz",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1865987",
+   "title": "GIT.COMMIT.PUSH HACKATHON",
    "reason": "low_signal_organizer"
   },
   {
@@ -419,8 +424,13 @@
    "reason": "not_a_competition"
   },
   {
-   "id": "unstop:1865987",
-   "title": "GIT.COMMIT.PUSH HACKATHON",
+   "id": "unstop:1858148",
+   "title": "Evolvers Hyderabad Season 2",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1877113",
+   "title": "आRAMBH",
    "reason": "low_signal_organizer"
   },
   {
@@ -647,11 +657,6 @@
    "id": "unstop:1821328",
    "title": "Neglected No More - Worldwide Health Awareness Quiz",
    "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1841418",
-   "title": "Brain Battle",
-   "reason": "deadline_passed"
   },
   {
    "id": "unstop:1841367",
@@ -954,13 +959,13 @@
    "reason": "deadline_passed"
   },
   {
-   "id": "devpost:30359",
-   "title": "CrackleHacks",
+   "id": "devpost:32343",
+   "title": "AI in Finance: Investing & Financial Decisions",
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32343",
-   "title": "AI in Finance: Investing & Financial Decisions",
+   "id": "devpost:30359",
+   "title": "CrackleHacks",
    "reason": "low_signal_organizer"
   },
   {
@@ -977,11 +982,6 @@
    "id": "devpost:31924",
    "title": "HACKRISE'26",
    "reason": "low_signal_organizer"
-  },
-  {
-   "id": "devpost:32274",
-   "title": "NeuroAI Hackathon",
-   "reason": "deadline_passed"
   },
   {
    "id": "devpost:32067",
@@ -1019,6 +1019,11 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "devpost:32470",
+   "title": "VentureForge: Winter Break Startup Challenge",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "devpost:32483",
    "title": "UEC BuildFest",
    "reason": "low_signal_organizer"
@@ -1034,13 +1039,13 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32320",
-   "title": "Interloop AI Hackathon",
+   "id": "devpost:32377",
+   "title": "Moss Inference Hackathon (Bengaluru Edition)",
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32377",
-   "title": "Moss Inference Hackathon (Bengaluru Edition)",
+   "id": "devpost:32320",
+   "title": "Interloop AI Hackathon",
    "reason": "outside_india_in_person"
   },
   {
@@ -1049,14 +1054,14 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:31918",
-   "title": "HackTCNJ 2027",
-   "reason": "outside_india_in_person"
-  },
-  {
    "id": "devpost:31882",
    "title": "CSAIC Hack-AI-Thon",
    "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:31918",
+   "title": "HackTCNJ 2027",
+   "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:28629",
@@ -1074,13 +1079,13 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32360",
-   "title": "Students in AI Build Challenge",
+   "id": "devpost:32357",
+   "title": "Innovation AI",
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32357",
-   "title": "Innovation AI",
+   "id": "devpost:32360",
+   "title": "Students in AI Build Challenge",
    "reason": "low_signal_organizer"
   },
   {
@@ -1089,14 +1094,14 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:28304",
-   "title": "Hoya Hacks 2027",
-   "reason": "outside_india_in_person"
-  },
-  {
    "id": "devpost:32455",
    "title": "Neighborhood Hacks: Accessibility Challenge 2027",
    "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:28304",
+   "title": "Hoya Hacks 2027",
+   "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:30689",
@@ -1159,11 +1164,6 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32470",
-   "title": "VentureForge: Winter Break Startup Challenge",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "devpost:32277",
    "title": "MOROCCO DEV CHALLENGE 2027",
    "reason": "low_signal_organizer"
@@ -1179,23 +1179,23 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:30418",
-   "title": "RebelHacks 2027",
-   "reason": "outside_india_in_person"
-  },
-  {
    "id": "devpost:32304",
    "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:29927",
-   "title": "GoatHacks 2027",
+   "id": "devpost:32293",
+   "title": "Columbia DevFest 2027",
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32293",
-   "title": "Columbia DevFest 2027",
+   "id": "devpost:30418",
+   "title": "RebelHacks 2027",
+   "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:29927",
+   "title": "GoatHacks 2027",
    "reason": "outside_india_in_person"
   },
   {
@@ -1234,6 +1234,16 @@
    "reason": "outside_india_in_person"
   },
   {
+   "id": "devpost:32468",
+   "title": "Playzy Games Hackathon",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:32438",
+   "title": "United Hacks V10",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "devpost:32347",
    "title": "LyfeHacks 2027",
    "reason": "low_signal_organizer"
@@ -1244,19 +1254,9 @@
    "reason": "invite_only"
   },
   {
-   "id": "devpost:32468",
-   "title": "Playzy Games Hackathon",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "devpost:30885",
    "title": "hacks test",
    "reason": "outside_india_in_person"
-  },
-  {
-   "id": "devpost:32438",
-   "title": "United Hacks V10",
-   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:30119",
@@ -1272,6 +1272,11 @@
    "id": "devpost:32397",
    "title": "Build for Illinois 2027",
    "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:32297",
+   "title": "hack55",
+   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:30402",
@@ -1319,14 +1324,14 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32297",
-   "title": "hack55",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "devpost:30853",
    "title": ".devHacks 2027",
    "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:32425",
+   "title": "Health Hacks",
+   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:32464",
@@ -1357,11 +1362,6 @@
    "id": "devpost:31181",
    "title": "Business Battlefield 2027",
    "reason": "outside_india_in_person"
-  },
-  {
-   "id": "devpost:32425",
-   "title": "Health Hacks",
-   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:31851",
@@ -1439,14 +1439,19 @@
    "reason": "outside_india_in_person"
   },
   {
+   "id": "devpost:32477",
+   "title": "Stupid Ideas Hackathon (NYC W27)",
+   "reason": "outside_india_in_person"
+  },
+  {
    "id": "devpost:32229",
    "title": "HackUNCP 2027",
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32477",
-   "title": "Stupid Ideas Hackathon (NYC W27)",
-   "reason": "outside_india_in_person"
+   "id": "devpost:32338",
+   "title": "BrewHacks 2027",
+   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:32467",
@@ -1469,6 +1474,16 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "devpost:32469",
+   "title": "SheHacks+ 11",
+   "reason": "invite_only"
+  },
+  {
+   "id": "devpost:32219",
+   "title": "Hack McWiCS 2027",
+   "reason": "outside_india_in_person"
+  },
+  {
    "id": "devpost:32475",
    "title": "RUMAD Appathon - SideQuest 2027",
    "reason": "outside_india_in_person"
@@ -1485,7 +1500,7 @@
   },
   {
    "id": "unstop:1858769",
-   "title": "VishwaNova 2.0: National Level Project Hackathon 2027",
+   "title": "VishwaNova - National Level Project Hackathon 2027",
    "reason": "duplicate"
   },
   {
@@ -1505,12 +1520,12 @@
   }
  ],
  "rejectedByReason": {
-  "low_signal_organizer": 205,
-  "not_a_competition": 13,
+  "not_a_competition": 14,
+  "low_signal_organizer": 207,
   "school_only": 6,
-  "deadline_passed": 7,
-  "outside_india_in_person": 56,
-  "invite_only": 9,
+  "outside_india_in_person": 57,
+  "deadline_passed": 5,
+  "invite_only": 10,
   "duplicate": 4
  },
  "sourceErrors": []
