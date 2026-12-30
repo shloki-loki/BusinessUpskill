@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-29T19:58:53.181Z",
+ "generatedAt": "2026-12-30T06:32:08.889Z",
  "fetched": 1177,
- "published": 876,
+ "published": 875,
  "rejected": [
   {
    "id": "unstop:1875905",
@@ -105,7 +105,7 @@
   },
   {
    "id": "unstop:1889301",
-   "title": "AI Quest 2026 | National-Level Artificial Intelligence Quiz Competition",
+   "title": "AI Quest 2027 | National-Level Artificial Intelligence Quiz Competition",
    "reason": "low_signal_organizer"
   },
   {
@@ -116,16 +116,6 @@
   {
    "id": "unstop:1891304",
    "title": "Pawstar'27",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1893905",
-   "title": "DevSprint India Hackathon",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1893952",
-   "title": "Campus Placement Aptitude Challenge 1 - 2027",
    "reason": "low_signal_organizer"
   },
   {
@@ -174,6 +164,16 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "unstop:1893905",
+   "title": "DevSprint India Hackathon",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1893952",
+   "title": "Campus Placement Aptitude Challenge 1 - 2027",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "unstop:1892751",
    "title": "Campus Ambassador Program",
    "reason": "not_a_competition"
@@ -186,11 +186,6 @@
   {
    "id": "unstop:1893186",
    "title": "Spot the AI Mistake 2027",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1887611",
-   "title": "Hack The New Year 2027",
    "reason": "low_signal_organizer"
   },
   {
@@ -221,11 +216,6 @@
   {
    "id": "unstop:1889876",
    "title": "CodeStorm X – AI Cybersecurity Open Innovation Hackathon",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1889873",
-   "title": "SSOJet Hackathon India 2027: Build a B2B SaaS App",
    "reason": "low_signal_organizer"
   },
   {
@@ -645,7 +635,7 @@
   },
   {
    "id": "unstop:1844126",
-   "title": "National Cognitive Olympiad",
+   "title": "National Cognitive Olympiad - December Edition",
    "reason": "low_signal_organizer"
   },
   {
@@ -954,6 +944,16 @@
    "reason": "deadline_passed"
   },
   {
+   "id": "devpost:32335",
+   "title": "NeuroQuest - Exploring the Science of the Mind",
+   "reason": "deadline_passed"
+  },
+  {
+   "id": "devpost:30359",
+   "title": "CrackleHacks",
+   "reason": "deadline_passed"
+  },
+  {
    "id": "devpost:31924",
    "title": "HACKRISE'26",
    "reason": "low_signal_organizer"
@@ -964,13 +964,13 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32141",
-   "title": "unihacks",
+   "id": "devpost:31641",
+   "title": "AGENTRA 2K26",
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:31641",
-   "title": "AGENTRA 2K26",
+   "id": "devpost:32141",
+   "title": "unihacks",
    "reason": "low_signal_organizer"
   },
   {
@@ -989,13 +989,13 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32483",
-   "title": "UEC BuildFest",
+   "id": "devpost:32495",
+   "title": "BeyondTomorrow Summit",
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32495",
-   "title": "BeyondTomorrow Summit",
+   "id": "devpost:32483",
+   "title": "UEC BuildFest",
    "reason": "low_signal_organizer"
   },
   {
@@ -1044,6 +1044,11 @@
    "reason": "outside_india_in_person"
   },
   {
+   "id": "devpost:32360",
+   "title": "Students in AI Build Challenge",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "devpost:32166",
    "title": "Launchly Project Sprint",
    "reason": "low_signal_organizer"
@@ -1059,11 +1064,6 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32360",
-   "title": "Students in AI Build Challenge",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "devpost:32346",
    "title": "DeFy'27",
    "reason": "outside_india_in_person"
@@ -1074,19 +1074,14 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:30110",
-   "title": "MEGA Hackathon 2027",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "devpost:32081",
    "title": "DragonHacks 2027: Fire and Ice",
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:30689",
-   "title": "BearHacks 2027",
-   "reason": "outside_india_in_person"
+   "id": "devpost:30110",
+   "title": "MEGA Hackathon 2027",
+   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:32082",
@@ -1094,13 +1089,18 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:30163",
-   "title": "H.A.R.D. Hack 2027",
+   "id": "devpost:30689",
+   "title": "BearHacks 2027",
    "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:31681",
    "title": "Decisions Modeling for Greater Philadelphia",
+   "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:30163",
+   "title": "H.A.R.D. Hack 2027",
    "reason": "outside_india_in_person"
   },
   {
@@ -1154,14 +1154,14 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32293",
-   "title": "Columbia DevFest 2027",
-   "reason": "outside_india_in_person"
-  },
-  {
    "id": "devpost:32447",
    "title": "SourceHacks V2",
    "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:32293",
+   "title": "Columbia DevFest 2027",
+   "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:32304",
@@ -1189,11 +1189,6 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32027",
-   "title": "Civic Hacks 2027",
-   "reason": "outside_india_in_person"
-  },
-  {
    "id": "devpost:32438",
    "title": "United Hacks V10",
    "reason": "low_signal_organizer"
@@ -1204,8 +1199,8 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:31488",
-   "title": "HenHacks 2027",
+   "id": "devpost:32027",
+   "title": "Civic Hacks 2027",
    "reason": "outside_india_in_person"
   },
   {
@@ -1219,6 +1214,21 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "devpost:31488",
+   "title": "HenHacks 2027",
+   "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:32411",
+   "title": "QTigerTraceX",
+   "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:32102",
+   "title": "VisionHacks",
+   "reason": "invite_only"
+  },
+  {
    "id": "devpost:31290",
    "title": "NSH @RPI 2027",
    "reason": "outside_india_in_person"
@@ -1227,11 +1237,6 @@
    "id": "devpost:30885",
    "title": "hacks test",
    "reason": "outside_india_in_person"
-  },
-  {
-   "id": "devpost:32102",
-   "title": "VisionHacks",
-   "reason": "invite_only"
   },
   {
    "id": "devpost:32297",
@@ -1249,13 +1254,18 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32411",
-   "title": "QTigerTraceX",
+   "id": "devpost:32397",
+   "title": "Build for Illinois 2027",
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32397",
-   "title": "Build for Illinois 2027",
+   "id": "devpost:31188",
+   "title": "N/A",
+   "reason": "invite_only"
+  },
+  {
+   "id": "devpost:31543",
+   "title": "SC Quantathon v4",
    "reason": "outside_india_in_person"
   },
   {
@@ -1271,16 +1281,6 @@
   {
    "id": "devpost:30263",
    "title": "Kent Hack Enough 2027",
-   "reason": "outside_india_in_person"
-  },
-  {
-   "id": "devpost:31188",
-   "title": "N/A",
-   "reason": "invite_only"
-  },
-  {
-   "id": "devpost:31543",
-   "title": "SC Quantathon v4",
    "reason": "outside_india_in_person"
   },
   {
@@ -1304,6 +1304,11 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "devpost:32403",
+   "title": "iNTUition V13.0",
+   "reason": "invite_only"
+  },
+  {
    "id": "devpost:30853",
    "title": ".devHacks 2027",
    "reason": "outside_india_in_person"
@@ -1314,11 +1319,6 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32403",
-   "title": "iNTUition V13.0",
-   "reason": "invite_only"
-  },
-  {
    "id": "devpost:31851",
    "title": "HackCWRU2027",
    "reason": "outside_india_in_person"
@@ -1326,6 +1326,11 @@
   {
    "id": "devpost:32444",
    "title": "Larpable Pitch Competition",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:32499",
+   "title": "QuantHacks",
    "reason": "low_signal_organizer"
   },
   {
@@ -1349,6 +1354,11 @@
    "reason": "outside_india_in_person"
   },
   {
+   "id": "devpost:32477",
+   "title": "Stupid Ideas Hackathon (NYC W27)",
+   "reason": "outside_india_in_person"
+  },
+  {
    "id": "devpost:31323",
    "title": "Stevens QuackHacks 2027",
    "reason": "outside_india_in_person"
@@ -1357,6 +1367,11 @@
    "id": "devpost:32080",
    "title": "HackVA",
    "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:32486",
+   "title": "Devsprint",
+   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:32290",
@@ -1384,16 +1399,6 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32477",
-   "title": "Stupid Ideas Hackathon (NYC W27)",
-   "reason": "outside_india_in_person"
-  },
-  {
-   "id": "devpost:32486",
-   "title": "Devsprint",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "devpost:32039",
    "title": "LumaHacks",
    "reason": "outside_india_in_person"
@@ -1417,6 +1422,16 @@
    "id": "devpost:32077",
    "title": "Firebird Hacks 2027",
    "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:32467",
+   "title": "CODE RED 5.0 Designathon",
+   "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:30137",
+   "title": "Hack The Herd 2026-27",
+   "reason": "invite_only"
   },
   {
    "id": "devpost:32229",
@@ -1447,16 +1462,6 @@
    "id": "devpost:32338",
    "title": "BrewHacks 2027",
    "reason": "low_signal_organizer"
-  },
-  {
-   "id": "devpost:32467",
-   "title": "CODE RED 5.0 Designathon",
-   "reason": "outside_india_in_person"
-  },
-  {
-   "id": "devpost:30137",
-   "title": "Hack The Herd 2026-27",
-   "reason": "invite_only"
   },
   {
    "id": "devpost:31346",
@@ -1510,12 +1515,12 @@
   }
  ],
  "rejectedByReason": {
-  "low_signal_organizer": 207,
+  "low_signal_organizer": 206,
   "not_a_competition": 16,
   "school_only": 5,
   "outside_india_in_person": 58,
   "invite_only": 11,
-  "deadline_passed": 1,
+  "deadline_passed": 3,
   "duplicate": 3
  },
  "sourceErrors": []
