@@ -1,8 +1,23 @@
 {
- "generatedAt": "2026-12-31T19:52:00.967Z",
- "fetched": 1132,
- "published": 839,
+ "generatedAt": "2027-01-01T06:57:35.783Z",
+ "fetched": 1145,
+ "published": 856,
  "rejected": [
+  {
+   "id": "unstop:1908346",
+   "title": "Call for Articles - TJEF Volume 12, Issue 1",
+   "reason": "not_a_competition"
+  },
+  {
+   "id": "unstop:1908207",
+   "title": "MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agents",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "unstop:1907017",
+   "title": "QuillCTF January 2027",
+   "reason": "low_signal_organizer"
+  },
   {
    "id": "unstop:1906766",
    "title": "The Sciene of Art - Battle of the Blueprint",
@@ -34,11 +49,6 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "unstop:1907549",
-   "title": "Vibe Coding Hackathon 2027",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "unstop:1854510",
    "title": "AI Builder Readiness Quiz: Principles of AI Before Building an AI Product",
    "reason": "low_signal_organizer"
@@ -46,11 +56,6 @@
   {
    "id": "unstop:1882664",
    "title": "AndroForge '27",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1876231",
-   "title": "ARONEX 1.0 – 24 Hours National Level Hackathon",
    "reason": "low_signal_organizer"
   },
   {
@@ -219,6 +224,11 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "unstop:1876231",
+   "title": "ARONEX 1.0 – 24 Hours National Level Hackathon",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "unstop:1903930",
    "title": "AWT Pitch & Build 2027: Free Online Startup Pitch Competition",
    "reason": "low_signal_organizer"
@@ -226,11 +236,6 @@
   {
    "id": "unstop:1875905",
    "title": "DataVerse 2.0",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1902420",
-   "title": "Skillinf Open Challenge 2027",
    "reason": "low_signal_organizer"
   },
   {
@@ -424,6 +429,11 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "unstop:1886195",
+   "title": "Pitch or Perish: Season 1 | Free National Startup Pitch Competition 2027",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "unstop:1883758",
    "title": "Live Project - Dream to be a Venture Capitalist?",
    "reason": "low_signal_organizer"
@@ -501,11 +511,6 @@
   {
    "id": "unstop:1853486",
    "title": "Build Your Bharat",
-   "reason": "low_signal_organizer"
-  },
-  {
-   "id": "unstop:1886195",
-   "title": "Pitch or Perish: Season 1 | Free National Startup Pitch Competition 2027",
    "reason": "low_signal_organizer"
   },
   {
@@ -694,11 +699,6 @@
    "reason": "not_a_competition"
   },
   {
-   "id": "unstop:1865987",
-   "title": "GIT.COMMIT.PUSH HACKATHON",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "unstop:1851287",
    "title": "INCURSION 1.0 - One Reality. Infinite Possibilities.",
    "reason": "low_signal_organizer"
@@ -839,6 +839,11 @@
    "reason": "low_signal_organizer"
   },
   {
+   "id": "unstop:1772235",
+   "title": "Hacknova'27 2.0",
+   "reason": "deadline_passed"
+  },
+  {
    "id": "unstop:1759619",
    "title": "The Arcticathon",
    "reason": "school_only"
@@ -859,29 +864,9 @@
    "reason": "invite_only"
   },
   {
-   "id": "devpost:32134",
-   "title": "Dev Winter of Creativity",
-   "reason": "deadline_passed"
-  },
-  {
-   "id": "devpost:32267",
-   "title": "Global Open source competition (Elite Coders Winter of Code)",
-   "reason": "deadline_passed"
-  },
-  {
-   "id": "devpost:27097",
-   "title": "evensonarisnord",
-   "reason": "deadline_passed"
-  },
-  {
    "id": "devpost:32495",
    "title": "BeyondTomorrow Summit",
    "reason": "low_signal_organizer"
-  },
-  {
-   "id": "devpost:31734",
-   "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
-   "reason": "deadline_passed"
   },
   {
    "id": "devpost:31641",
@@ -899,18 +884,28 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32350",
-   "title": "CSAI RESEARCH | WINTER 26",
-   "reason": "deadline_passed"
-  },
-  {
    "id": "devpost:31974",
    "title": "PhysTech 2027: Physical Activity and Technology Hack Day",
    "reason": "low_signal_organizer"
   },
   {
+   "id": "devpost:32209",
+   "title": "JanHacks™ 2027",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "devpost:32483",
    "title": "UEC BuildFest",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:32031",
+   "title": "Steel City Codes Healthcare Hackathon",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:32237",
+   "title": "New years goal hackothon",
    "reason": "low_signal_organizer"
   },
   {
@@ -949,14 +944,14 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:31918",
-   "title": "HackTCNJ 2027",
-   "reason": "outside_india_in_person"
-  },
-  {
    "id": "devpost:32360",
    "title": "Students in AI Build Challenge",
    "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:31918",
+   "title": "HackTCNJ 2027",
+   "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:32357",
@@ -989,14 +984,14 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:28304",
-   "title": "Hoya Hacks 2027",
-   "reason": "outside_india_in_person"
-  },
-  {
    "id": "devpost:32082",
    "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
    "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:28304",
+   "title": "Hoya Hacks 2027",
+   "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:32081",
@@ -1004,8 +999,8 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32209",
-   "title": "JanHacks™ 2027",
+   "id": "devpost:32438",
+   "title": "United Hacks V10",
    "reason": "low_signal_organizer"
   },
   {
@@ -1024,11 +1019,6 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32438",
-   "title": "United Hacks V10",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "devpost:32149",
    "title": "Knightlytics",
    "reason": "low_signal_organizer"
@@ -1039,23 +1029,23 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:29980",
-   "title": "Vibe Code Animated Maps",
-   "reason": "invite_only"
-  },
-  {
    "id": "devpost:32431",
    "title": "JerseyJam",
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:31612",
-   "title": "NTU Beyond Binary Techathon 2027",
-   "reason": "outside_india_in_person"
+   "id": "devpost:29980",
+   "title": "Vibe Code Animated Maps",
+   "reason": "invite_only"
   },
   {
    "id": "devpost:32414",
    "title": "Africa Digital ID Hackathon 2027",
+   "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:31612",
+   "title": "NTU Beyond Binary Techathon 2027",
    "reason": "outside_india_in_person"
   },
   {
@@ -1069,14 +1059,14 @@
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:32447",
-   "title": "SourceHacks V2",
+   "id": "devpost:32499",
+   "title": "QuantHacks",
    "reason": "low_signal_organizer"
   },
   {
-   "id": "devpost:31340",
-   "title": "Hook Em Hacks 2027",
-   "reason": "outside_india_in_person"
+   "id": "devpost:32447",
+   "title": "SourceHacks V2",
+   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:32293",
@@ -1084,9 +1074,9 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32499",
-   "title": "QuantHacks",
-   "reason": "low_signal_organizer"
+   "id": "devpost:31340",
+   "title": "Hook Em Hacks 2027",
+   "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:32304",
@@ -1102,11 +1092,6 @@
    "id": "devpost:31945",
    "title": "Forgehacks",
    "reason": "invite_only"
-  },
-  {
-   "id": "devpost:32031",
-   "title": "Steel City Codes Healthcare Hackathon",
-   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:31674",
@@ -1159,14 +1144,14 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:30885",
-   "title": "hacks test",
-   "reason": "outside_india_in_person"
-  },
-  {
    "id": "devpost:32297",
    "title": "hack55",
    "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:30885",
+   "title": "hacks test",
+   "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:32189",
@@ -1189,6 +1174,11 @@
    "reason": "outside_india_in_person"
   },
   {
+   "id": "devpost:32486",
+   "title": "Devsprint",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "devpost:31188",
    "title": "N/A",
    "reason": "invite_only"
@@ -1209,11 +1199,6 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32486",
-   "title": "Devsprint",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "devpost:30263",
    "title": "Kent Hack Enough 2027",
    "reason": "outside_india_in_person"
@@ -1224,9 +1209,24 @@
    "reason": "outside_india_in_person"
   },
   {
+   "id": "devpost:32506",
+   "title": "Marina Winter STEM Challenge 2027",
+   "reason": "low_signal_organizer"
+  },
+  {
    "id": "devpost:32418",
    "title": "Interlake Programming Club 2026 Winter Hackathon",
    "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:32492",
+   "title": "Hack the Concrete Jungle: Las Vegas — CES 2027 Black Tech, AI & Business",
+   "reason": "low_signal_organizer"
+  },
+  {
+   "id": "devpost:32493",
+   "title": "Swift Hacks",
+   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:30853",
@@ -1234,9 +1234,9 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32492",
-   "title": "Hack the Concrete Jungle: Las Vegas — CES 2027 Black Tech, AI & Business",
-   "reason": "low_signal_organizer"
+   "id": "devpost:32477",
+   "title": "Stupid Ideas Hackathon (NYC W27)",
+   "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:32403",
@@ -1254,14 +1254,9 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32506",
-   "title": "Marina Winter STEM Challenge 2027",
+   "id": "devpost:32471",
+   "title": "Ryze Hacks 2027",
    "reason": "low_signal_organizer"
-  },
-  {
-   "id": "devpost:32477",
-   "title": "Stupid Ideas Hackathon (NYC W27)",
-   "reason": "outside_india_in_person"
   },
   {
    "id": "devpost:31851",
@@ -1289,6 +1284,11 @@
    "reason": "invite_only"
   },
   {
+   "id": "devpost:31323",
+   "title": "Stevens QuackHacks 2027",
+   "reason": "outside_india_in_person"
+  },
+  {
    "id": "devpost:32000",
    "title": "EagleHacks 2027",
    "reason": "outside_india_in_person"
@@ -1304,14 +1304,14 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:31323",
-   "title": "Stevens QuackHacks 2027",
-   "reason": "outside_india_in_person"
-  },
-  {
    "id": "devpost:32080",
    "title": "HackVA",
    "reason": "outside_india_in_person"
+  },
+  {
+   "id": "devpost:31346",
+   "title": "Hack the Concrete Jungle: Detroit — Mobility + Manufacturing",
+   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:32290",
@@ -1344,11 +1344,6 @@
    "reason": "outside_india_in_person"
   },
   {
-   "id": "devpost:32471",
-   "title": "Ryze Hacks 2027",
-   "reason": "low_signal_organizer"
-  },
-  {
    "id": "devpost:32039",
    "title": "LumaHacks",
    "reason": "outside_india_in_person"
@@ -1362,11 +1357,6 @@
    "id": "devpost:30137",
    "title": "Hack The Herd 2026-27",
    "reason": "invite_only"
-  },
-  {
-   "id": "devpost:31346",
-   "title": "Hack the Concrete Jungle: Detroit — Mobility + Manufacturing",
-   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:32436",
@@ -1387,11 +1377,6 @@
    "id": "devpost:32484",
    "title": "CODE-A-THON 2.0",
    "reason": "outside_india_in_person"
-  },
-  {
-   "id": "devpost:32237",
-   "title": "New years goal hackothon",
-   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:32469",
@@ -1427,11 +1412,6 @@
    "id": "devpost:32219",
    "title": "Hack McWiCS 2027",
    "reason": "outside_india_in_person"
-  },
-  {
-   "id": "devpost:32493",
-   "title": "Swift Hacks",
-   "reason": "low_signal_organizer"
   },
   {
    "id": "devpost:32507",
@@ -1470,11 +1450,11 @@
   }
  ],
  "rejectedByReason": {
-  "low_signal_organizer": 195,
-  "not_a_competition": 14,
+  "not_a_competition": 15,
+  "low_signal_organizer": 194,
   "school_only": 4,
+  "deadline_passed": 1,
   "invite_only": 13,
-  "deadline_passed": 5,
   "outside_india_in_person": 61,
   "duplicate": 1
  },
